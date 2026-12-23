@@ -40,3 +40,8 @@ demos/*/resources
 
 # Orphan temp file from initial commit — not referenced by any page
 tmp1diyms31.webp
+
+# Scheduled posts and publishing tools (not public pages)
+_queue
+scripts
+.github
