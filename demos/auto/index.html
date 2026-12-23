@@ -77,49 +77,13 @@
   </header>
 
   <!-- Hero with vehicle selector -->
-  <section class="ts-hero">
-    <aside class="tour-stop">
-      <div class="tour-stop-head">
-        <svg class="tour-stop-mark" viewBox="0 0 32 32" aria-hidden="true">
-          <path d="M4 10l4 12 4-9 4 9 4-12M22 10v12M28 10v12" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-        </svg>
-        <span>Wireset · Feature</span>
-      </div>
-      <div class="tour-stop-body">
-        <span class="tour-stop-num" aria-hidden="true">01</span>
-        <p class="tour-stop-text">
-          <strong>Vehicle-first hero.</strong>
-          They tell you what they drive before clicking book — no "what year again?" phone tag.
-        </p>
-      </div>
-    </aside>
-
-    <div class="ts-container ts-hero-inner">
-      <div class="ts-hero-copy">
-        <p class="ts-eyebrow"><span class="ts-tick">▸</span> Independent · Indianapolis · Since 2009</p>
-        <h1>Honest auto repair on the near west side.</h1>
-        <p class="ts-hero-sub">ASE-certified techs. Posted prices on routine work. Loaner cars when you need one. No upsell to a $4,000 service package you didn't ask for.</p>
-        <div class="ts-hero-cta">
-          <a href="#ts-booking" class="ts-btn ts-btn-primary">Book a service<span aria-hidden="true">&nbsp;→</span></a>
-          <a href="tel:+13175550118" class="ts-btn ts-btn-ghost">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
-            </svg>
-            <span>(317) 555-0118</span>
-          </a>
-        </div>
-        <ul class="ts-hero-trust">
-          <li>ASE-Certified</li>
-          <li>12-mo / 12k warranty</li>
-          <li>Loaners available</li>
-          <li>Same-week scheduling</li>
-        </ul>
-      </div>
-
-      <div class="ts-hero-form" aria-label="Vehicle service selector">
-        <p class="ts-form-tag"><span aria-hidden="true">▸</span> FIND A SLOT</p>
-        <p class="ts-form-title">What do you drive?</p>
-        <div class="ts-vehicle-row">
+  <section class="tsx">
+    <div class="tsx-ticket">
+      <p class="tsx-top"><span>Work order</span><span>Tenth Street · Indianapolis</span></p>
+      <h1>Honest auto repair on the near west side.</h1>
+      <p class="tsx-stamp">Posted prices</p>
+      <p class="tsx-label">What do you drive, and what's it doing?</p>
+      <div class="ts-vehicle-row">
           <div class="ts-field">
             <label for="ts-year">YEAR</label>
             <select id="ts-year">
@@ -156,11 +120,27 @@
             <option>Something else</option>
           </select>
         </div>
-        <a href="#ts-booking" class="ts-btn ts-btn-primary ts-btn-block">See available times<span aria-hidden="true">&nbsp;→</span></a>
-        <p class="ts-form-fine">No account needed. Most slots confirm in under 60 seconds.</p>
-      </div>
+        <a href="#ts-booking" class="tsx-go">See available times →</a>
+      <p class="tsx-sign"><span>ASE-certified</span><span>12-mo / 12k warranty</span><span>Loaners</span></p>
     </div>
+    <p class="tsx-call">Rather talk? <a href="tel:+13175550118">(317) 555-0118</a></p>
   </section>
+
+  <aside class="tour-stop tour-stop-below">
+      <div class="tour-stop-head">
+        <svg class="tour-stop-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M4 10l4 12 4-9 4 9 4-12M22 10v12M28 10v12" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Wireset · Feature</span>
+      </div>
+      <div class="tour-stop-body">
+        <span class="tour-stop-num" aria-hidden="true">01</span>
+        <p class="tour-stop-text">
+          <strong>Vehicle-first hero.</strong>
+          They tell you what they drive before clicking book — no "what year again?" phone tag.
+        </p>
+      </div>
+    </aside>
 
   <!-- Live status banner -->
   <section class="ts-status" aria-label="Shop status">

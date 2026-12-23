@@ -73,8 +73,17 @@
   </header>
 
   <!-- Hero -->
-  <section class="cl-hero">
-    <aside class="tour-stop">
+  <section class="clx">
+    <p class="clx-status"><span id="cl-board-day">TONIGHT</span> · <span id="cl-board-status">OPEN UNTIL 9 PM</span></p>
+    <div class="clx-mid">
+      <h1>Casa<br>Lupita</h1>
+      <p>Al pastor on hand-pressed tortillas.<br>Cherrywood, East Austin.</p>
+      <div class="clx-cta"><a href="#cl-menu" class="clx-a">Menu</a><a href="#cl-find" class="clx-b">Directions</a></div>
+    </div>
+    <div class="clx-tonight"><span id="cl-tonight-label">Tonight</span><b><em>Cochinita pibil</em> $5</b><b><em>Tamarindo</em> $4</b></div>
+  </section>
+
+  <aside class="tour-stop tour-stop-below">
       <div class="tour-stop-head">
         <svg class="tour-stop-mark" viewBox="0 0 32 32" aria-hidden="true">
           <path d="M4 10l4 12 4-9 4 9 4-12M22 10v12M28 10v12" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
@@ -89,41 +98,6 @@
         </p>
       </div>
     </aside>
-
-    <div class="cl-container cl-hero-inner">
-      <div class="cl-hero-copy">
-        <p class="cl-eyebrow"><span aria-hidden="true">✦</span> East Austin · Cherrywood · Since 2019</p>
-        <h1 class="cl-hero-title">Hand-pressed tortillas. Slow al pastor. <em>Lime that hits.</em></h1>
-        <p class="cl-hero-sub">Family taquería on the east side. Real masa, slow-cooked everything, and salsa that'll ruin you for chain places. Counter service, picnic tables, dogs welcome on the patio.</p>
-        <div class="cl-hero-cta">
-          <a href="#cl-menu" class="cl-btn cl-btn-primary">See the menu<span aria-hidden="true">&nbsp;↓</span></a>
-          <a href="#cl-find" class="cl-btn cl-btn-ghost">Get directions<span aria-hidden="true">&nbsp;→</span></a>
-        </div>
-      </div>
-
-      <div class="cl-hero-visual">
-        <img class="cl-hero-img" src="hero_food.jpg" alt="Hand-pressed al pastor tacos with lime and salsa" loading="eager" />
-        <aside class="cl-board" aria-label="Today's specials">
-        <div class="cl-board-head">
-          <span class="cl-board-day" id="cl-board-day">TUESDAY · OCT 28</span>
-          <span class="cl-board-status" id="cl-board-status">OPEN UNTIL 9 PM</span>
-        </div>
-        <div class="cl-board-rule" aria-hidden="true"></div>
-        <div class="cl-board-block">
-          <p class="cl-board-tag">Chef's special</p>
-          <p class="cl-board-feature"><em>Cochinita pibil</em></p>
-          <p class="cl-board-detail">slow-roasted Yucatán pork, achiote, pickled onion · <strong>$5</strong> per taco · all night</p>
-        </div>
-        <div class="cl-board-rule" aria-hidden="true"></div>
-        <div class="cl-board-block">
-          <p class="cl-board-tag">Agua del día</p>
-          <p class="cl-board-feature"><em>Tamarindo</em></p>
-          <p class="cl-board-detail">tart, sweet, a little spicy · <strong>$4</strong></p>
-        </div>
-      </aside>
-      </div>
-    </div>
-  </section>
 
   <!-- Gallery strip -->
   <section class="cl-gallery" aria-label="Selected dishes and craft">
@@ -629,6 +603,8 @@
     /* ----- Chalkboard (hero) ----- */
     const boardDay = document.getElementById('cl-board-day');
     const boardStatus = document.getElementById('cl-board-status');
+    const tonight = document.getElementById('cl-tonight-label');
+    if (tonight) tonight.textContent = todayHours && todayHours.c >= 21 ? 'Tonight' : 'Specials';
     if (boardDay) {
       boardDay.textContent = `${DAY_FULL[d].toUpperCase()} · ${MONTH_SHORT[now.getMonth()]} ${now.getDate()}`;
     }
