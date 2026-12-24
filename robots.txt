@@ -3,6 +3,9 @@
 User-agent: *
 Allow: /
 
+# --- AI search and assistant bots are allowed (covered by the default above):
+# they can send customers here. ---
+
 # --- AI training / scraping bots: opt out ---
 # These crawl heavily and provide no traffic in return. Note that
 # robots.txt is a request, not enforcement — Cloudflare Bot
@@ -12,16 +15,7 @@ Allow: /
 User-agent: GPTBot
 Disallow: /
 
-User-agent: ChatGPT-User
-Disallow: /
-
-User-agent: OAI-SearchBot
-Disallow: /
-
 User-agent: ClaudeBot
-Disallow: /
-
-User-agent: Claude-Web
 Disallow: /
 
 User-agent: anthropic-ai
@@ -31,12 +25,6 @@ User-agent: CCBot
 Disallow: /
 
 User-agent: Google-Extended
-Disallow: /
-
-User-agent: PerplexityBot
-Disallow: /
-
-User-agent: Perplexity-User
 Disallow: /
 
 User-agent: Bytespider
@@ -70,9 +58,6 @@ User-agent: cohere-ai
 Disallow: /
 
 User-agent: TimpiBot
-Disallow: /
-
-User-agent: YouBot
 Disallow: /
 
 # --- High-volume SEO crawlers we don't benefit from ---
