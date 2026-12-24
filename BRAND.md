@@ -101,20 +101,20 @@ radial-gradient(circle at top right, rgba(245,165,36,.22), transparent 60%)
 
 ## 4. Logo & mark
 
-**Mark concept:** A stylized **"W"** followed by two vertical strokes — reads as "W" plus
-signal/wire bars, tying to "Wire-set." Thin geometric line work, fully rounded caps and joins.
+**Mark concept:** Two Ws side by side whose inner tips meet in one point, for "Wireset Web."
+The first W is amber and sits on top; the second is white (navy on light backgrounds).
+Thin geometric line work, fully rounded caps and joins.
 
-**Geometry (SVG, 32×32 viewBox):**
+**Geometry (SVG):** draw the second W first so the amber one covers the shared tip.
 ```svg
-<svg viewBox="0 0 32 32">
-  <path d="M4 10l4 12 4-9 4 9 4-12M22 10v12M28 10v12"
-        stroke="currentColor" stroke-width="2.4" fill="none"
-        stroke-linecap="round" stroke-linejoin="round"/>
+<svg viewBox="2.5 8.5 35 15" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M20 10l4 12 4-9 4 9 4-12" stroke="#ffffff"/>
+  <path d="M4 10l4 12 4-9 4 9 4-12" stroke="#f5a524"/>
 </svg>
 ```
 
 **Lockups:**
-- **App / favicon:** navy rounded square (`rx=6`), amber strokes (`#f5a524`).
+- **App / favicon:** navy rounded square (`rx=6`), amber and white strokes.
 - **In-header:** amber mark, no square, sitting on the navy bar, beside the wordmark.
 
 **Wordmark:** "Wireset Web" set in the body font, **700 weight**, letter-spacing `-0.01em`,
@@ -124,8 +124,8 @@ white on navy. Mark + wordmark gap ≈ `0.55em`.
 height). Keep round caps/joins at every size — that roundness is the brand's "friendly but
 technical" signal.
 
-**Don'ts:** don't fill the mark solid, don't use square caps, don't recolor strokes anything
-but amber (on dark) or navy (on light), don't add a drop shadow to the mark itself.
+**Don'ts:** don't fill the mark solid, don't use square caps, don't use colors other than
+amber plus white (on dark) or navy (on light), don't add a drop shadow to the mark itself.
 
 ---
 
@@ -217,9 +217,9 @@ TYPE
   Accent words in headlines: amber
 
 LOGO
-  Stylized "W" + two vertical strokes, thin line, rounded caps
-  Amber strokes on navy; or navy on light
-  App icon: navy rounded square + amber mark
+  Two Ws sharing one tip, thin line, rounded caps
+  Amber W + white W on navy; amber + navy on light
+  App icon: navy rounded square + the two Ws
 
 SHAPE
   Pill buttons (radius 999px), 14px card radius
